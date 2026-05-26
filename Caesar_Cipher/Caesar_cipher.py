@@ -4,7 +4,7 @@ class main:
 
     def get_input(self) -> None: 
         while True:
-            blank_string = str(input("Enter string to decrypt: "))
+            blank_string = str(input("Enter string to encrypt: "))
             if blank_string.isalpha():
                 blank_string = blank_string.lower()
                 self.blank_string = blank_string

@@ -26,8 +26,11 @@ The script was created with Python3 and the built-in functions in it
 <!--Remove the below lines and add yours -->
 ```bash
 python3 caesarcypher.py 
-Enter string to decrypt: hello
+```bash
+python Caesar_cipher.py
+Enter string to encrypt: hello
 khoor
+```
 ```
 ## 📺 Demo
 <p align="center">
